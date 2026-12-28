@@ -7,11 +7,14 @@ import { launchedStandards } from '../data/standards';
 interface Props {
   route?: string;
   standard?: string; // standard slug to pre-tick
+  standards?: string[]; // option labels to pre-tick; labels without their own page are added to the list
   course?: string;
   heading?: string;
   sub?: string;
 }
-const { route = '', standard = '', course = '', heading = 'Tell us what you need', sub = 'We’ll get back to you about the next step.' } = Astro.props;
+const { route = '', standard = '', standards = [], course = '', heading = 'Tell us what you need', sub = 'We’ll get back to you about the next step.' } = Astro.props;
+const base = launchedStandards.map((s) => ({ label: s.code.split(':')[0], on: s.slug === standard }));
+const options = [...base, ...standards.filter((x) => !base.some((b) => b.label === x)).map((label) => ({ label, on: true }))].map((o) => ({ ...o, on: o.on || standards.includes(o.label) }));
 ---
 <div class="form-panel border-t-2 border-gold bg-white p-6 text-ink shadow-[0_24px_60px_-30px_rgba(0,0,0,0.45)] sm:p-8" id="enquiry">
   <p class="text-[22px] font-medium tracking-[-0.015em]">{heading}</p>
@@ -67,8 +70,8 @@ const { route = '', standard = '', course = '', heading = 'Tell us what you need
         <div>
           <span class="label">Standard(s)</span>
           <div class="grid grid-cols-2 gap-1.5 text-sm sm:grid-cols-3">
-            {launchedStandards.map((s) => (
-              <label class="flex items-center gap-2"><input type="checkbox" name="standards" value={s.code.split(':')[0]} checked={s.slug === standard} class="accent-teal" /> {s.code.split(':')[0]}</label>
+            {options.map((o) => (
+              <label class="flex items-center gap-2"><input type="checkbox" name="standards" value={o.label} checked={o.on} class="accent-teal" /> {o.label}</label>
             ))}
           </div>
         </div>

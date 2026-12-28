@@ -293,7 +293,7 @@ export const regulations: Regulation[] = [
       { t: 'Operate', d: 'Handle data subject requests, breaches and transfer assessments through defined workflows.' },
     ],
     howWeHelp: ['Data inventory and records of processing', 'PDPL gap assessment', 'Privacy notices, consent and processor contracts', 'Breach and data subject request workflows', 'Cross-border transfer assessment support', 'Privacy controls tracked alongside security controls'],
-    relatedStandards: ['iso-27001'],
+    relatedStandards: ['iso-27701', 'iso-27001'],
     relatedModules: ['governance-risk-compliance', 'cybersecurity-compliance', 'document-management'],
     faqs: [
       { q: 'Does the PDPL apply to companies outside Saudi Arabia?', a: 'It can. The law covers processing of personal data of individuals in Saudi Arabia, including by organisations based elsewhere.' },
@@ -440,7 +440,7 @@ export const regulations: Regulation[] = [
       'Organisations operating in more than one regime, for example onshore and in DIFC or ADGM, need a single privacy programme that maps to each set of rules.',
     ],
     howWeHelp: ['Applicability review across onshore and free-zone regimes', 'Data inventory and records of processing', 'Privacy notices, consent and processor contracts', 'Breach and data subject request workflows'],
-    relatedStandards: ['iso-27001'],
+    relatedStandards: ['iso-27701', 'iso-27001'],
     relatedModules: ['governance-risk-compliance', 'document-management'],
     faqs: [legal],
   },

@@ -2,7 +2,7 @@
 
 Generated from the production build for `https://isogrcadvisory.com`. Regenerate after content changes.
 
-- **61 pages**, **58 indexable**, **58 in the sitemap**
+- **65 pages**, **62 indexable**, **62 in the sitemap**
 - Noindex: enquiry form, thank-you page, 404
 - Every page has: unique title and meta description, one H1, canonical URL, Open Graph and Twitter card tags, Organization schema; inner pages also have visible breadcrumbs and BreadcrumbList schema
 
@@ -17,11 +17,12 @@ Generated from the production build for `https://isogrcadvisory.com`. Regenerate
 | `/privacy/` | Privacy Notice \| ISO GRC Advisory | Privacy notice | yes | ProfessionalService, BreadcrumbList |
 | `/thank-you/` | Thank you \| ISO GRC Advisory | Thanks — your enquiry is in | no | ProfessionalService, BreadcrumbList |
 
-## ISO Advisory (16)
+## ISO Advisory (19)
 
 | URL | Title | H1 | Index | Schema |
 |---|---|---|---|---|
 | `/iso/` | ISO Advisory & Certification Readiness, UAE & KSA \| ISO GRC Advisory | Which ISO standard do you actually need? | yes | ProfessionalService, BreadcrumbList |
+| `/iso/cloud-security/` | ISO 27001, 27017 & 27018 for Cloud and SaaS \| UAE & KSA | Cloud security standards for SaaS and hosting providers | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-14001/` | ISO 14001 Certification Readiness in UAE & KSA \| ISO GRC Advisory | ISO 14001 — Environmental Management System (EMS) in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-17025/` | ISO/IEC 17025 Accreditation Readiness in UAE & KSA | ISO/IEC 17025 — Testing & Calibration Laboratories in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-20000-1/` | ISO/IEC 20000-1 Certification Readiness in UAE & KSA | ISO/IEC 20000-1 — IT Service Management (ITSM) in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
@@ -29,6 +30,7 @@ Generated from the production build for `https://isogrcadvisory.com`. Regenerate
 | `/iso/iso-22000/` | ISO 22000 Certification Readiness in UAE & KSA \| ISO GRC Advisory | ISO 22000 — Food Safety Management System (FSMS) in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-22301/` | ISO 22301 Certification Readiness in UAE & KSA \| ISO GRC Advisory | ISO 22301 — Business Continuity Management System (BCMS) in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-27001/` | ISO/IEC 27001 Certification Readiness in UAE & KSA | ISO/IEC 27001 — Information Security Management System (ISMS) in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
+| `/iso/iso-27701/` | ISO/IEC 27701 Certification Readiness in UAE & KSA | ISO/IEC 27701 — Privacy Information Management System (PIMS) in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-29993/` | ISO 29993 Certification Readiness in UAE & KSA \| ISO GRC Advisory | ISO 29993 — Learning Services Outside Formal Education in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-30414/` | ISO 30414 Implementation Support in UAE & KSA \| ISO GRC Advisory | ISO 30414 — Human Capital Reporting in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-31000/` | ISO 31000 Implementation Support in UAE & KSA \| ISO GRC Advisory | ISO 31000 — Risk Management in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
@@ -36,6 +38,7 @@ Generated from the production build for `https://isogrcadvisory.com`. Regenerate
 | `/iso/iso-42001/` | ISO/IEC 42001 Certification Readiness in UAE & KSA | ISO/IEC 42001 — Artificial Intelligence Management System (AIMS) in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-45001/` | ISO 45001 Certification Readiness in UAE & KSA \| ISO GRC Advisory | ISO 45001 — Occupational Health & Safety Management System (OH&S) in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-55001/` | ISO 55001 Certification Readiness in UAE & KSA \| ISO GRC Advisory | ISO 55001 — Asset Management System in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
+| `/iso/iso-9001-2026-transition/` | ISO 9001:2026 Transition Gap Assessment \| UAE & KSA | Move your ISO 9001 certificate to the 2026 edition | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/iso/iso-9001/` | ISO 9001 Certification Readiness in UAE & KSA \| ISO GRC Advisory | ISO 9001 — Quality Management System (QMS) in the UAE & Saudi Arabia | yes | ProfessionalService, BreadcrumbList, FAQPage |
 
 ## GRC Advisory (13)
@@ -79,7 +82,7 @@ Generated from the production build for `https://isogrcadvisory.com`. Regenerate
 | `/training/` | Training: ISO Auditor & Professional Courses \| ISO GRC Advisory | Auditor and professional training — public, virtual or at your premises | yes | ProfessionalService, BreadcrumbList |
 | `/workforce/` | Workforce & L&D: Corporate Academies & Coaching \| ISO GRC Advisory | Build the capability your strategy depends on | yes | ProfessionalService, BreadcrumbList |
 
-## Resources (6)
+## Resources (7)
 
 | URL | Title | H1 | Index | Schema |
 |---|---|---|---|---|
@@ -87,6 +90,7 @@ Generated from the production build for `https://isogrcadvisory.com`. Regenerate
 | `/resources/grc-maturity-check/` | GRC Maturity Check: Free Self-Assessment \| ISO GRC Advisory | How mature is your GRC programme? | yes | ProfessionalService, BreadcrumbList |
 | `/resources/grc-software-buyers-guide/` | GRC Software Buyer’s Checklist \| ISO GRC Advisory | GRC software buyer’s checklist | yes | ProfessionalService, BreadcrumbList |
 | `/resources/internal-vs-lead-auditor/` | Internal Auditor vs Lead Auditor: Which Course? \| ISO GRC Advisory | Internal auditor or lead auditor? | yes | ProfessionalService, BreadcrumbList |
+| `/resources/iso-27001-vs-soc-2/` | ISO 27001 vs SOC 2: Which Do You Need? \| UAE & KSA | ISO 27001 vs SOC 2: which do you need? | yes | ProfessionalService, BreadcrumbList, FAQPage |
 | `/resources/iso-readiness-check/` | ISO Readiness Check: Free Self-Assessment \| ISO GRC Advisory | How ready are you for an ISO audit? | yes | ProfessionalService, BreadcrumbList |
 | `/resources/iso-standard-selection-guide/` | Which ISO Standard Do I Need? UAE & KSA Guide \| ISO GRC Advisory | Which ISO standard do I need? | yes | ProfessionalService, BreadcrumbList |
 

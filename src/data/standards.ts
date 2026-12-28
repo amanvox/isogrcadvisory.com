@@ -3,6 +3,8 @@
 // Outcome type matters: some standards lead to certification, 17025 to accreditation,
 // and guidance standards (31000, 30414) to neither — copy must stay accurate to that.
 
+import { privacyGuide, type Guide } from './guides';
+
 export type Outcome = 'certification' | 'accreditation' | 'guidance';
 
 export interface Standard {
@@ -17,12 +19,14 @@ export interface Standard {
   regionalDrivers: { uae: string; ksa: string };
   courses: string[];
   faqs: { q: string; a: string }[];
+  guide?: Guide; // optional long-form content
+  links?: { href: string; t: string }[]; // focused pages for this standard
 }
 
 export const standards: Standard[] = [
   {
     slug: 'iso-9001',
-    code: 'ISO 9001:2015',
+    code: 'ISO 9001:2026',
     name: 'Quality Management System (QMS)',
     family: 'Quality & Operations',
     outcome: 'certification',
@@ -38,6 +42,7 @@ export const standards: Standard[] = [
       uae: 'Commonly requested in vendor registration for federal and emirate-level entities, utilities and large developers, and often the first step toward an integrated management system (IMS).',
       ksa: 'Frequently asked for in tender prequalification and supplier registration with government and large energy buyers; a practical foundation for Vision 2030-era growth and local-content programmes.',
     },
+    links: [{ href: '/iso/iso-9001-2026-transition/', t: 'Certified to ISO 9001:2015? Plan your move to the 2026 edition' }],
     courses: ['ISO 9001 Foundation', 'ISO 9001 Internal Auditor', 'ISO 9001 Lead Auditor', 'ISO 9001 Implementation'],
     faqs: [
       { q: 'How long does ISO 9001 implementation take?', a: 'For most small and mid-sized organisations, preparation typically runs over several months depending on size, sites and how much is already documented. A scoping call gives you a realistic plan for your situation.' },
@@ -63,6 +68,11 @@ export const standards: Standard[] = [
       uae: 'Often mapped alongside UAE Information Assurance requirements and sector frameworks (for example Dubai’s information security regulations and health-sector standards).',
       ksa: 'Commonly aligned with NCA Essential Cybersecurity Controls (ECC) and, for financial institutions, the SAMA Cybersecurity Framework — one ISMS can provide much of the evidence these require.',
     },
+    links: [
+      { href: '/iso/cloud-security/', t: 'SaaS, cloud or hosting provider? See ISO 27001 with 27017 and 27018' },
+      { href: '/resources/iso-27001-vs-soc-2/', t: 'US customers asking for SOC 2? Compare it with ISO 27001' },
+      { href: '/iso/iso-27701/', t: 'Handling personal data? See ISO 27701 for privacy' },
+    ],
     courses: ['ISO 27001 Foundation', 'ISO 27001 Internal Auditor', 'ISO 27001 Lead Auditor', 'ISO 27001 Lead Implementer'],
     faqs: [
       { q: 'We are still on the 2013 version — what now?', a: 'The transition period to ISO/IEC 27001:2022 has ended, so certificates now need to be to the 2022 edition. A gap assessment against the updated Annex A controls is the usual starting point.' },
@@ -116,8 +126,34 @@ export const standards: Standard[] = [
     ],
   },
   {
+    slug: 'iso-27701',
+    code: 'ISO/IEC 27701:2025',
+    name: 'Privacy Information Management System (PIMS)',
+    family: 'Risk, Security & Continuity',
+    outcome: 'certification',
+    launch: true,
+    summary:
+      'A management system for handling personal data responsibly, with clear roles, risk assessment and controls. Since the 2025 edition you can certify to it on its own, without holding ISO 27001 first.',
+    whoNeedsIt: [
+      'SaaS, HR technology, fintech and health technology companies that handle personal data',
+      'Service providers whose customers ask how personal data is protected',
+      'Organisations building one privacy programme across Saudi, UAE and overseas rules',
+    ],
+    regionalDrivers: {
+      uae: 'Helps organisations manage the federal data protection law alongside separate DIFC and ADGM rules in one privacy programme.',
+      ksa: 'Gives structure to the work the Saudi PDPL calls for, such as records of processing, individual requests, breach handling and transfers outside the Kingdom.',
+    },
+    courses: [],
+    faqs: [
+      { q: 'Do we need ISO 27001 before ISO 27701?', a: 'No, not since the 2025 edition. You can certify to ISO 27701 on its own. If you already hold ISO 27001, much of the management system can be shared.' },
+      { q: 'Does ISO 27701 make us compliant with the Saudi or UAE PDPL?', a: 'No. Certification to a voluntary standard does not prove legal compliance. It gives you a structured system and evidence that support your legal obligations, which you should confirm with your legal advisers.' },
+      { q: 'We hold a certificate to the 2019 edition. What should we do?', a: 'Plan your move to the 2025 edition. Several accreditation bodies are working to an end date of October 2028. Ask your certification body for its schedule, then start with a gap assessment.' },
+    ],
+    guide: privacyGuide,
+  },
+  {
     slug: 'iso-14001',
-    code: 'ISO 14001:2015',
+    code: 'ISO 14001:2026',
     name: 'Environmental Management System (EMS)',
     family: 'HSE & Sustainability',
     outcome: 'certification',
@@ -130,7 +166,9 @@ export const standards: Standard[] = [
       ksa: 'Commonly requested by large project owners and energy-sector buyers, and aligned with the Saudi Green Initiative direction of travel.',
     },
     courses: ['ISO 14001 Foundation', 'ISO 14001 Lead Auditor', 'Carbon Footprint Measurement & Reduction', 'Certified ESG Professional'],
-    faqs: [],
+    faqs: [
+      { q: 'We are certified to ISO 14001:2015. What now?', a: 'ISO 14001:2026 was published in April 2026 and replaces the 2015 edition. Existing certificates have a transition period of about three years, ending in 2029. Ask your certification body for its exact cut-off date and plan the move around a scheduled audit.' },
+    ],
   },
   {
     slug: 'iso-45001',
@@ -184,7 +222,7 @@ export const standards: Standard[] = [
   },
   {
     slug: 'iso-21001',
-    code: 'ISO 21001:2018',
+    code: 'ISO 21001:2025',
     name: 'Educational Organisations Management System (EOMS)',
     family: 'People & Learning',
     outcome: 'certification',

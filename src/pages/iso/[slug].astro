@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { clip } from '../../lib/seo';
 import LeadForm from '../../components/LeadForm.astro';
+import GuideBody from '../../components/GuideBody.astro';
 import Faq from '../../components/Faq.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import { launchedStandards, outcomeLabel, type Standard } from '../../data/standards';
@@ -56,6 +57,14 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
     <p class="mt-4 text-sm text-ink-soft">Timelines depend on size, sites and existing documentation — you get a realistic plan after scoping, not a one-size promise.</p>
   </section>
 
+  {s.links && (
+    <section class="container-x py-6">
+      <ul class="space-y-3">{s.links.map((l) => <li><a class="link-arrow" href={l.href}>{l.t} <span aria-hidden="true">→</span></a></li>)}</ul>
+    </section>
+  )}
+
+  {s.guide && <GuideBody guide={s.guide} />}
+
   {s.courses.length > 0 && (
     <section class="container-x py-12">
       <h2 class="h2">{short} training</h2>
@@ -76,5 +85,5 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
   )}
 
   <Faq items={baseFaqs} title={`${short} questions`} />
-  <CtaBand title={`Start with a ${short} readiness review`} href={`/resources/iso-readiness-check/?standard=${encodeURIComponent(short)}`} label="Take the readiness check" text="Seven questions, two minutes — see where you stand before the first call." />
+  <CtaBand title={`Start with an ${short} readiness review`} href={`/resources/iso-readiness-check/?standard=${encodeURIComponent(short)}`} label="Take the readiness check" text="Seven questions, two minutes — see where you stand before the first call." />
 </Base>

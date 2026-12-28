@@ -18,6 +18,16 @@ const families = [...new Set(launchedStandards.map((s) => s.family))];
       </div>
     </div>
   </section>
+  <section class="container-x pt-14">
+    <h2 class="text-xl font-semibold">Common projects</h2>
+    <div class="mt-5 grid gap-4 md:grid-cols-3">
+      {[
+        ['/iso/iso-9001-2026-transition/', 'ISO 9001:2026 transition', 'Certified to the 2015 edition? You have until 30 September 2029.'],
+        ['/iso/cloud-security/', 'Cloud security: ISO 27001, 27017 and 27018', 'One project for SaaS, cloud and hosting providers.'],
+        ['/resources/iso-27001-vs-soc-2/', 'ISO 27001 or SOC 2?', 'Choose the one your customers will accept.'],
+      ].map(([href, t, d]) => <a href={href} class="card transition hover:border-teal"><p class="font-semibold">{t}</p><p class="mt-2 text-sm text-ink-soft">{d}</p></a>)}
+    </div>
+  </section>
   {families.map((f) => (
     <section class="container-x pt-14">
       <h2 class="text-xl font-semibold">{f}</h2>
