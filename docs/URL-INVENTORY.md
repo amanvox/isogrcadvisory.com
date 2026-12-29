@@ -10,7 +10,7 @@ Generated from the production build for `https://isogrcadvisory.com`. Regenerate
 
 | URL | Title | H1 | Index | Schema |
 |---|---|---|---|---|
-| `/` | ISO GRC Advisory \| ISO, GRC & Training in UAE & Saudi Arabia | ISO readiness, auditor training and compliance capability for the UAE and Saudi Arabia. | yes | ProfessionalService, WebSite, FAQPage |
+| `/` | ISO 27001 for Technology Companies \| UAE & Saudi Arabia | ISO for technology companies, by people who understand technology. | yes | ProfessionalService, WebSite, FAQPage |
 | `/404.html` | Page not found \| ISO GRC Advisory | Page not found | no | ProfessionalService |
 | `/about/` | About Us: ISO, GRC & Training Advisory \| ISO GRC Advisory | Practical compliance capability for the UAE and Saudi Arabia. | yes | ProfessionalService, BreadcrumbList |
 | `/enquire/` | Book a Scoping Call \| ISO GRC Advisory | Tell us what you need. | no | ProfessionalService, BreadcrumbList |
